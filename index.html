@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inara Henna Art</title>
+    <link rel ="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="logo-container">
+        <img src="Inara_logo.jpg" alt="Logo Inara Henna Art" class="logo">
+    </div class="container">
+    <h1>Inara_HennaGlow</h1>
+    <h3>"Selamat Datang di Inara_HennaGlow"</h3>
+    <h5>~ Pesan layanan henna cantik untuk acara spesialmu ~</h5>
+    <div class="deskripsi">
+        <h2>✨Menyediakan Jasa Henna untuk Pengantin dan Acara Spesial💅🏻</h2>
+        <p>✅Henna premium dengan warna tajam dan tahan lama.</p>
+        <p>✅Desain ekskulusif dan bisa custom sesuai keinginan (bisa ditambah gem & gliter).</p>
+        <p>✅Menggunakan bagan alami di kulit.</p>
+        <p>✅Layanan tersedia untuk acara Pernikahan, Pertunangan, khitanan, dan acara lainnya.</p>
+    </div>
+     <div class="paket"></div>
+        <ul>
+            <li><strong><b>🌿Paket simpel:</b></strong> Tangan depan & belakang dimulai dari harga <span>(Rp 25.000 - Rp 50.000)</span></li>
+            <li><strong><b>💍Paket Pengantin:</b></strong>  Full tangan & kaki dimulai dari harga <span>(Rp 85.000 - Rp 150.000)</span></li>
+            <li><strong><b>🎨Custom Design:</b></strong>    Sesuai request, Tambahan gliter & gem <span>(Rp 5000 - Rp 10.000)</span></li>
+        </ul>
+    </div>
+        <p class="catatan">
+            <strong>NB:</strong>Harga menyesuaikan kerumitan desain dan bagian yang di hias😊
+        </p>
+    </div>
+    <h4>Daftar Paket Henna :</h4>
+        <ol>
+            <li>
+                <h3>Paket Simpel</h3>
+                <div class="galeri">
+                    <div class="produk">
+                         <img src="gambar/simpel1.jpg" alt ="Henna Simpel 1" class="gambar-produk" data-harga="25000" onclick="pilihGambar('simpel',this)">
+                            <p class="harga">Rp 25.000</p>
+                    </div>
+                    <div class="produk">
+                        <img src="gambar/simpel2.jpg" alt ="Henna Simpel 2" class="gambar-produk" data-harga="25000" onclick="pilihGambar('simpel',this)">
+                             <p class="harga">Rp 25.000</p>  
+                    </div>
+                    <div class="produk">
+                        <img src="gambar/simpel3.jpg" alt ="Henna Simpel 3" class="gambar-produk" data-harga="25000" onclick="pilihGambar('simpel',this)">
+                            <p class="harga">Rp 25.000</p>
+                    </div>
+                    <div class="produk">
+                        <img src="gambar/simpel4.jpg" alt ="Henna Simpel 4" class="gambar-produk" data-harga="25000" onclick="pilihGambar('simpel',this)">
+                            <p class="harga">Rp 25.000</p>
+                    </div>
+                    <div class="produk">
+                        <img src="gambar/simpel5.jpg" alt ="Henna Simpel 5" class="gambar-produk" data-harga="25000" onclick="pilihGambar('simpel',this)">
+                             <p class="harga">Rp 25.000</p>
+                    </div>
+                    <div class="produk">
+                        <img src="gambar/simpel6.jpg" alt ="Henna Simpel 6" class="gambar-produk" data-harga="35000" onclick="pilihGambar('simpel',this)">
+                            <p class="harga">Rp 30.000</p>
+                    </div>
+                    <div class="produk">
+                        <img src="gambar/simpel7.jpg" alt ="Henna Simpel 7" class="gambar-produk" data-harga="35000" onclick="pilihGambar('simpel',this)">
+                            <p class="harga">Rp 35.000</p>
+                    </div>
+                    <div class="produk">
+                        <img src="gambar/simpel8.jpg" alt ="Henna Simpel 8" class="gambar-produk" data-harga="45000" onclick="pilihGambar('simpel',this)">
+                            <p class="harga">Rp 45.000</p>
+                    </div>
+                    <div class="produk">
+                         <img src="gambar/simpel9.jpg" alt ="Henna Simpel 9" class="gambar-produk" data-harga="40000" onclick="pilihGambar('simpel',this)">
+                             <p class="harga">Rp 40.000</p>
+                    </div>
+                    <div class="produk">
+                        <img src="gambar/simpel10.jpg" alt ="Henna Simpel 10" class="gambar-produk" data-harga="50000" onclick="pilihGambar('simpel',this)">
+                             <p class="harga">Rp 50.000</p>
+                    </div>
+                </div>
+                jumlah:<input type="number"id="jumlah1"min="1" value="1">
+                <button onclick="tambahKeranjang('paket simpel', 'jumlah1', 'simpel')">Tambah ke Keranjang</button>
+            </li>
+
+            <li>
+                <h3>Paket Pengantin</h3>
+                <div class="galeri">
+                    <div class="produk">
+                        <img src="gambar/pengantin1.jpg" alt ="Paket Pengantin 1" data-harga="85000" class="gambar-produk" onclick="pilihGambar('pengantin',this)">
+                            <p class="harga">Rp 85.000</p>
+                    </div>
+                    <div class="produk">
+                        <img src="gambar/pengantin2.jpg" alt ="Paket Pengantin 2" data-harga="10000" class="gambar-produk" onclick="pilihGambar('pengantin',this)">
+                            <p class="harga">Rp 100.000</p>
+                    </div>
+                    <div class="produk">
+                        <img src="gambar/pengantin3.jpg" alt ="Paket Pengantin 3" data-harga="12000" class="gambar-produk" onclick="pilihGambar('pengantin',this)">
+                             <p class="harga">Rp 120.000</p>
+                    </div>
+                    <div class="produk">
+                        <img src="gambar/pengantin4.jpg" alt ="Paket Pengantin 4" data-harga="125000" class="gambar-produk" onclick="pilihGambar('pengantin',this)">
+                            <p class="harga">Rp 125.000</p>
+                    </div>
+                    <div class="produk">
+                        <img src="gambar/pengantin5.jpg" alt ="Paket Pengantin 5" data-harga="125000" class="gambar-produk" onclick="pilihGambar('pengantin',this)">
+                            <p class="harga">Rp 125.000</p>
+                    </div>
+                    <div class="produk">
+                        <img src="gambar/pengantin6.jpg" alt ="Paket Pengantin 6" data-harga="125000" class="gambar-produk" onclick="pilihGambar('pengantin',this)">
+                            <p class="harga">Rp 125.000</p>
+                    </div>
+                    <div class="produk">
+                         <img src="gambar/pengantin7.jpg" alt ="Paket Pengantin 7" data-harga="140000" class="gambar-produk" onclick="pilihGambar('pengantin',this)">
+                            <p class="harga">Rp 140.000</p>
+                    </div>
+                    <div class="produk">
+                        <img src="gambar/pengantin8.jpg" alt ="Paket Pengantin 8" data-harga="150000" class="gambar-produk" onclick="pilihGambar('pengantin',this)">
+                            <p class="harga">Rp 150.000</p>
+                    </div>
+                    <div class="produk">
+                        <img src="gambar/pengantin9.jpg" alt ="Paket Pengantin 9" data-harga="160000" class="gambar-produk" onclick="pilihGambar('pengantin',this)">
+                            <p class="harga">Rp 165.000</p>
+                    </div>
+                    <div class="produk">
+                        <img src="gambar/pengantin10.jpg" alt ="Paket Pengantin 10" data-harga="180000" class="gambar-produk" onclick="pilihGambar('pengantin',this)">
+                            <p class="harga">Rp 180.000</p>
+                    </div>
+                </div>
+                jumlah:<input type="number"id="jumlah2"min="1" value="1">
+                <button onclick="tambahKeranjang('paket pengantin', 'jumlah2', 'pengantin')">Tambah ke Keranjang</button>
+            </li>   
+        </ol>
+        <hr>
+        <h3>Keranjang Belanja</h3>
+        <div id="keranjang"></div>
+        <button id="checkout" onclick="checkout()">Checkout</button>
+        <button id="pesanWA" onclick="pesanWA()">Pesan via WhatsApp</button>
+        <hr>
+        <div class="kontak">
+            <h3>📞Hubungi Kami</h3>
+            <p>Ingin pesan henna atau konsultasi desain? Silahkan hubungi melalui👇🏻</p>
+            <p><strong>WhatsApp:</strong>
+                <a href="https:/wa.me/6287787371051" target="_blank">Klik disini untuk Chat langsung></a>
+            </p>
+            <p><strong>📍Alamat:</strong> Dsn.Aeng penay-Ds.Blumbungan-Kec.Larangan-Kab.Pamekasan</p>
+        </div>
+        <h3>✨Jadikan Momen Spesial Anda Lebih Indah Dengan Sentuhan henna Art Yang Elegan✨</h3>
+
+        <script src="script.js"></script>
+
+</body>
+</html>
